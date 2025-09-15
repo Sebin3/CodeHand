@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import ProfessionalBanner from '../components/ProfessionalBanner';
+import fondosenas from '../assets/fondosenas.png';
 
 const HomePage = () => {
   return (
@@ -114,7 +115,7 @@ const HomePage = () => {
 
           {/* Columna derecha: placeholder para imagen */}
           <div className="mt-6 md:mt-10">
-            <img src="/src/assets/fondosenas.png" alt="Cómo funciona" className="w-full md:w-full lg:w-10/12 mx-auto aspect-video object-cover" />
+            <img src={fondosenas}	 alt="Fondo señas" className="w-full md:w-full lg:w-10/12 mx-auto aspect-video object-cover" />
           </div>
         </div>
       </section>      
